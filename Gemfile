@@ -8,7 +8,7 @@ gem "puma", ">= 5.0"
 gem "jbuilder"
 
 gem "vite_rails", "~> 3.0"
-gem "inertia_rails", "~> 3.6"
+gem "inertia_rails", "~> 3.21"
 
 gem "faraday"
 
